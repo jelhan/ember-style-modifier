@@ -109,8 +109,8 @@ importers:
         specifier: 10.1.9
         version: 10.1.9(eslint@9.39.5(jiti@2.7.0))
       eslint-plugin-ember:
-        specifier: 13.11.7
-        version: 13.11.7(@babel/eslint-parser@8.1.2(@babel/core@8.1.4)(eslint@9.39.5(jiti@2.7.0)))(@typescript-eslint/parser@8.46.3(eslint@9.39.5(jiti@2.7.0))(typescript@6.0.3))(eslint@9.39.5(jiti@2.7.0))(typescript@6.0.3)
+        specifier: 13.11.8
+        version: 13.11.8(@babel/eslint-parser@8.1.2(@babel/core@8.1.4)(eslint@9.39.5(jiti@2.7.0)))(@typescript-eslint/parser@8.46.3(eslint@9.39.5(jiti@2.7.0))(typescript@6.0.3))(eslint@9.39.5(jiti@2.7.0))(typescript@6.0.3)
       eslint-plugin-import:
         specifier: 2.32.0
         version: 2.32.0(@typescript-eslint/parser@8.46.3(eslint@9.39.5(jiti@2.7.0))(typescript@6.0.3))(eslint@9.39.5(jiti@2.7.0))
@@ -2868,8 +2868,8 @@ packages:
       eslint-import-resolver-webpack:
         optional: true
 
-  eslint-plugin-ember@13.11.7:
-    resolution: {integrity: sha512-NOIgv+yboI5t+HK6Rw6zKk5elevDmX3ECgPN+wnJkI6mrXNoiBy7ys9Fyq+EQNGatDGQm9q8whn+b18S+yRIWw==}
+  eslint-plugin-ember@13.11.8:
+    resolution: {integrity: sha512-dVi0AC/rIUlESVg5AcfN+Cz8DnbY/TD0Md0dhHnr2U8CDqjB32LTMgNsOgMBtPADnSta8iZAJSytDJzIjzPEFQ==}
     engines: {node: '>= 20.19'}
     peerDependencies:
       '@typescript-eslint/parser': '*'
@@ -9300,7 +9300,7 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  eslint-plugin-ember@13.11.7(@babel/eslint-parser@8.1.2(@babel/core@8.1.4)(eslint@9.39.5(jiti@2.7.0)))(@typescript-eslint/parser@8.46.3(eslint@9.39.5(jiti@2.7.0))(typescript@6.0.3))(eslint@9.39.5(jiti@2.7.0))(typescript@6.0.3):
+  eslint-plugin-ember@13.11.8(@babel/eslint-parser@8.1.2(@babel/core@8.1.4)(eslint@9.39.5(jiti@2.7.0)))(@typescript-eslint/parser@8.46.3(eslint@9.39.5(jiti@2.7.0))(typescript@6.0.3))(eslint@9.39.5(jiti@2.7.0))(typescript@6.0.3):
     dependencies:
       '@ember-data/rfc395-data': 0.0.4
       aria-query: 5.3.2
