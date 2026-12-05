@@ -76,8 +76,8 @@ importers:
         specifier: 1.11.1
         version: 1.11.1
       '@glint/tsserver-plugin':
-        specifier: 2.7.17
-        version: 2.7.17(ember-source@7.4.1(@glimmer/component@2.2.1))
+        specifier: 2.7.18
+        version: 2.7.18(ember-source@7.4.1(@glimmer/component@2.2.1))
       '@rollup/plugin-babel':
         specifier: 7.2.0
         version: 7.2.0(@babel/core@8.1.5)(rollup@4.69.1)
@@ -974,8 +974,8 @@ packages:
     peerDependencies:
       typescript: '>=5.6.0'
 
-  '@glint/ember-tsc@1.14.4':
-    resolution: {integrity: sha512-yWWMiu5aGcSrXodSjnrM38RY8Kph5gPSUb9oauczoE7VkcD4duVlamGU47xuKBIUUtNQjUVA9zRnSKF4CTMgbA==}
+  '@glint/ember-tsc@1.14.5':
+    resolution: {integrity: sha512-e4MAHnN+sYVSFxqEuYhYgoXnqy3d/iTrED1zucVL5CnM1tVhtyjkLuLqbCIumBKyUq6at2yWIh4RjVpE8efMYQ==}
     hasBin: true
     peerDependencies:
       ember-source: '>=3.28.0'
@@ -1008,11 +1008,14 @@ packages:
   '@glint/template@1.11.1':
     resolution: {integrity: sha512-E6jqIzkgeM0wq0dRHstf0UXx68DSmK+xozh0E6JsorHLdcu+1tDW7T+Espun2zeWjBQxnUH0F6Hn7IF3CmmyGg==}
 
+  '@glint/template@1.11.2':
+    resolution: {integrity: sha512-G4d4ohD3amAXobAwYMha64zf07Vay/EmF2m3VQT9S1bCjewFuS3eGO82dLvQc/F0iMD1XlnfagrXuAvvaM9cGQ==}
+
   '@glint/template@1.6.0-alpha.3':
     resolution: {integrity: sha512-S7k7EWjNr6KMZ1+XJcVKLdy7/M9AaFh+zfmXwfJlRaVhjM6lBhn5KGUnf33sJ63EHzyorWKsCsiqxyXSx0GAYQ==}
 
-  '@glint/tsserver-plugin@2.7.17':
-    resolution: {integrity: sha512-q1cnNFPTD6xipP5jTGrOLRDGdqtFc+aMwfTxNN5sud5F4VinTEl7x4q7N1BIEhsmerIkUK17WPQn+xTBc+0AeQ==}
+  '@glint/tsserver-plugin@2.7.18':
+    resolution: {integrity: sha512-mexH5TaaTXdBzDHdpJOv6RsaWslOzcvxhGCLZ5/s74T6gJVAHHJHPoLzqkNgmG+09Jyze0IQcXEyrHLk0D8ipA==}
 
   '@humanfs/core@0.19.2':
     resolution: {integrity: sha512-UhXNm+CFMWcbChXywFwkmhqjs3PRCmcSa/hfBgLIb7oQ5HNb1wS0icWsGtSAUNgefHeI+eBrA8I1fxmbHsGdvA==}
@@ -7285,10 +7288,10 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@glint/ember-tsc@1.14.4(ember-source@7.4.1(@glimmer/component@2.2.1))(typescript@5.9.3)':
+  '@glint/ember-tsc@1.14.5(ember-source@7.4.1(@glimmer/component@2.2.1))(typescript@5.9.3)':
     dependencies:
       '@glimmer/syntax': 0.97.0
-      '@glint/template': 1.11.1
+      '@glint/template': 1.11.2
       '@volar/kit': 2.4.31(typescript@5.9.3)
       '@volar/language-core': 2.4.31
       '@volar/language-server': 2.4.31(typescript@5.9.3)
@@ -7327,11 +7330,13 @@ snapshots:
 
   '@glint/template@1.11.1': {}
 
+  '@glint/template@1.11.2': {}
+
   '@glint/template@1.6.0-alpha.3': {}
 
-  '@glint/tsserver-plugin@2.7.17(ember-source@7.4.1(@glimmer/component@2.2.1))':
+  '@glint/tsserver-plugin@2.7.18(ember-source@7.4.1(@glimmer/component@2.2.1))':
     dependencies:
-      '@glint/ember-tsc': 1.14.4(ember-source@7.4.1(@glimmer/component@2.2.1))(typescript@5.9.3)
+      '@glint/ember-tsc': 1.14.5(ember-source@7.4.1(@glimmer/component@2.2.1))(typescript@5.9.3)
       '@volar/language-core': 2.4.31
       '@volar/typescript': 2.4.31(typescript@5.9.3)
       jiti: 2.7.0
