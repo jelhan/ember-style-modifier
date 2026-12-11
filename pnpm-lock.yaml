@@ -124,8 +124,8 @@ importers:
         specifier: 3.10.2
         version: 3.10.2
       prettier-plugin-ember-template-tag:
-        specifier: 2.1.8
-        version: 2.1.8(prettier@3.10.2)
+        specifier: 2.1.9
+        version: 2.1.9(prettier@3.10.2)
       qunit:
         specifier: 3.0.0
         version: 3.0.0
@@ -4371,8 +4371,8 @@ packages:
     resolution: {integrity: sha512-vkcDPrRZo1QZLbn5RLGPpg/WmIQ65qoWWhcGKf/b5eplkkarX0m9z8ppCat4mlOqUsWpyNuYgO3VRyrYHSzX5g==}
     engines: {node: '>= 0.8.0'}
 
-  prettier-plugin-ember-template-tag@2.1.8:
-    resolution: {integrity: sha512-ioLdBFoZ11kuiuFF9/bGwHgzjiU3vQVOF1rQhcuEqGc1jmKBH+G3i3BL2yHGum2Z2IQOE/7MPstYo5iAU0Uhlw==}
+  prettier-plugin-ember-template-tag@2.1.9:
+    resolution: {integrity: sha512-dCovhHDz0DBhoKJMWy1bWBx5W0OGFyEiylNCIx9NKVSpjHsLKx4nACRfvY9TSQrJMNZWZB/PR162AI7emuJs3Q==}
     engines: {node: 18.* || >= 20}
     peerDependencies:
       prettier: '>= 3.0.0'
@@ -10990,13 +10990,11 @@ snapshots:
 
   prelude-ls@1.2.1: {}
 
-  prettier-plugin-ember-template-tag@2.1.8(prettier@3.10.2):
+  prettier-plugin-ember-template-tag@2.1.9(prettier@3.10.2):
     dependencies:
-      '@babel/traverse': 7.29.17
+      '@babel/traverse': 8.1.6
       content-tag: 4.3.0
       prettier: 3.10.2
-    transitivePeerDependencies:
-      - supports-color
 
   prettier@2.8.8: {}
 
