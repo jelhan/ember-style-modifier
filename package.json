@@ -58,7 +58,7 @@
     "ember-modifier": "^3.2.7 || ^4.0.0"
   },
   "devDependencies": {
-    "@babel/core": "8.1.8",
+    "@babel/core": "8.1.9",
     "@babel/eslint-parser": "8.1.8",
     "@babel/plugin-transform-typescript": "8.1.8",
     "@babel/runtime": "8.1.8",
