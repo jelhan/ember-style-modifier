@@ -55,8 +55,8 @@ importers:
         specifier: 1.21.4
         version: 1.21.4(@babel/core@8.1.9)(@glint/template@1.11.2)
       '@embroider/vite':
-        specifier: 1.8.5
-        version: 1.8.5(@babel/core@8.1.9)(@embroider/core@4.6.11(@glint/template@1.11.2))(@glint/template@1.11.2)(vite@8.4.4(@types/node@26.6.12)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.1))
+        specifier: 1.8.6
+        version: 1.8.6(@babel/core@8.1.9)(@embroider/core@4.6.11(@glint/template@1.11.2))(@glint/template@1.11.2)(vite@8.4.4(@types/node@26.6.12)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.1))
       '@eslint/js':
         specifier: 9.39.5
         version: 9.39.5
@@ -897,8 +897,8 @@ packages:
     resolution: {integrity: sha512-ZHTVF1Md6HiPPdpi5ESU5JlG2m4HRXIVebCka6BoMIfzyPlSjgYmpflv6Cmiq9UUyhe+/3LTMdx53vAV7O9g2Q==}
     engines: {node: 12.* || 14.* || >= 16}
 
-  '@embroider/vite@1.8.5':
-    resolution: {integrity: sha512-e7jWq659dIAT3yUgoCBdcD3eOkFAcIGY0LGUdgs5xYTiQREb2oDTRM7g7mCMwEhMhjhVXQJGd7LyLmH1Dd6P5w==}
+  '@embroider/vite@1.8.6':
+    resolution: {integrity: sha512-NI+4hwkpQpVmQn/8+Xlnl1s2EzJn0UBUSnwl58MpBcm+ZU+UM5G1F4XMnlnj/jsqJv9FmVkozABE+WiNcyI7Ww==}
     peerDependencies:
       '@babel/core': ^7.22.9 || ^8.0.0
       '@embroider/core': ^4.6.11
@@ -7170,7 +7170,7 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@embroider/vite@1.8.5(@babel/core@8.1.9)(@embroider/core@4.6.11(@glint/template@1.11.2))(@glint/template@1.11.2)(vite@8.4.4(@types/node@26.6.12)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.1))':
+  '@embroider/vite@1.8.6(@babel/core@8.1.9)(@embroider/core@4.6.11(@glint/template@1.11.2))(@glint/template@1.11.2)(vite@8.4.4(@types/node@26.6.12)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.1))':
     dependencies:
       '@embroider/core': 4.6.11(@glint/template@1.11.2)
       '@embroider/macros': 1.21.4(@babel/core@8.1.9)(@glint/template@1.11.2)
